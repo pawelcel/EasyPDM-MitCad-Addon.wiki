@@ -12,7 +12,7 @@ one file, with nothing to install and no .NET needed.
 Double-click `easypdm-mitcad` (`easypdm-mitcad.exe` on Windows). Its icon appears in the system tray,
 and everything is in the icon's menu (right-click it on Windows).
 
-<!-- tray menu picture -->
+![The EasyPDM for MitCad menu in the system tray: Upload, Download, Report a problem, Folder, Log out, MitCad program, Start with the computer, Show the log, Quit](images/tray-menu.png)
 
 It finds MitCad by itself: the MitCad that is running, else where it was found before, else the usual
 places (a MitCad AppImage in `~/Applications`, `~/.local/opt/mitcad`, `~/.local/bin`, `/opt` or
